@@ -1,0 +1,51 @@
+.counter-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.counter-container h1 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.counter-container h2 {
+  font-size: 70px;
+  margin: 0 0 40px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.buttons button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.decrease {
+  background-color: #ff4d4d;
+  color: white;
+}
+
+.reset {
+  background-color: #555;
+  color: white;
+}
+
+.increase {
+  background-color: #4caf50;
+  color: white;
+}
+
+.buttons button:hover {
+  transform: scale(1.05);
+  opacity: 0.85;
+}
